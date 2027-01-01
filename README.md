@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=260&section=header&text=ROHIT%20CHAUHAN&fontSize=52&fontColor=ffffff&fontAlignY=34&desc=FULL%20STACK%20%2F%20BACKEND%20ENGINEER&descAlignY=57&descSize=18&descColor=C4B5FD&color=0:09090B,35:1E1B4B,65:312E81,100:0F766E" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=260&section=header&animation=fadeIn&text=ROHIT%20CHAUHAN&fontSize=52&fontColor=ffffff&fontAlignY=34&desc=FULL%20STACK%20%2F%20BACKEND%20ENGINEER&descAlignY=57&descSize=18&descColor=C4B5FD&color=0:09090B,35:1E1B4B,65:312E81,100:0F766E" width="100%"/>
 
 <br/>
 
@@ -29,6 +29,8 @@
 <img src="https://komarev.com/ghpvc/?username=chauhan2023&style=flat-square&color=7C3AED&label=PROFILE+VIEWS"/>
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=header&color=0:7C3AED,50:312E81,100:0F766E" width="100%"/>
 
 ---
 
@@ -61,7 +63,7 @@ I also work across the frontend and mobile stack, which lets me take products fr
 
 <td width="35%" align="center">
 
-<img src="https://raw.githubusercontent.com/Chauhan2023/Chauhan2023/main/assets/coding.gif" width="240"/>
+<img src="assets/coding.svg" width="340" alt="Animated code editor"/>
 
 <br/><br/>
 
@@ -250,38 +252,7 @@ Mobile-first wellness platform combining consultations, habit tracking, content,
 
 <div align="center">
 
-```text
-┌──────────────┐
-│    IDEA 💡   │
-└──────┬───────┘
-       ↓
-┌──────────────┐
-│  ARCHITECTURE│
-│   + DATABASE │
-└──────┬───────┘
-       ↓
-┌──────────────┐
-│    BACKEND   │
-│  APIs + Logic│
-└──────┬───────┘
-       ↓
-┌──────────────┐
-│ FRONTEND / 📱│
-│    MOBILE    │
-└──────┬───────┘
-       ↓
-┌──────────────┐
-│ TEST + REVIEW│
-└──────┬───────┘
-       ↓
-┌──────────────┐
-│   CI / CD 🚀 │
-└──────┬───────┘
-       ↓
-┌──────────────┐
-│  PRODUCTION  │
-└──────────────┘
-```
+<img src="assets/how-i-ship.svg" width="520" alt="Animated shipping pipeline: Idea to Production"/>
 
 </div>
 
@@ -301,7 +272,7 @@ Mobile-first wellness platform combining consultations, habit tracking, content,
 
 <br/><br/>
 
-Architecture → Implementation → Review → Testing → Production
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2000&pause=500&color=0F766E&center=true&vCenter=true&width=700&lines=Architecture;Implementation;Review;Testing;Production" alt="Architecture to Production typing animation"/>
 
 </div>
 
@@ -328,6 +299,8 @@ Architecture → Implementation → Review → Testing → Production
 </picture>
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=soft&height=90&section=header&color=0:0F766E,50:312E81,100:7C3AED" width="100%"/>
 
 ---
 
@@ -371,6 +344,6 @@ Architecture → Implementation → Review → Testing → Production
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:0F766E,35:312E81,65:1E1B4B,100:09090B" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&animation=fadeIn&color=0:0F766E,35:312E81,65:1E1B4B,100:09090B" width="100%"/>
 
 </div>
