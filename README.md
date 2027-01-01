@@ -319,6 +319,14 @@ Architecture → Implementation → Review → Testing → Production
 
 <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=chauhan2023&theme=transparent&hide_border=true&include_all_commits=false&count_private=false&layout=compact&title_color=A78BFA&text_color=D4D4D8" height="170"/>
 
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Chauhan2023/Chauhan2023/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Chauhan2023/Chauhan2023/output/github-contribution-grid-snake.svg" />
+  <img alt="github contribution snake" src="https://raw.githubusercontent.com/Chauhan2023/Chauhan2023/output/github-contribution-grid-snake.svg" />
+</picture>
+
 </div>
 
 ---
