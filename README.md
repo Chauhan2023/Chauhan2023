@@ -294,10 +294,6 @@ Mobile-first wellness platform combining consultations, habit tracking, content,
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=chauhan2023&theme=react-dark&hide_border=true&area=true" width="100%" alt="Animated contribution activity graph"/>
-
-<br/><br/>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Chauhan2023/Chauhan2023/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Chauhan2023/Chauhan2023/output/github-contribution-grid-snake.svg" />
