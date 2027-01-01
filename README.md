@@ -38,7 +38,7 @@
 <tr>
 <td width="65%" valign="top">
 
-### Hey, I'm Rohit 👋
+### Hey, I'm Rohit <img src="assets/waving-hand.svg" width="30" alt="waving hand"/>
 
 I'm a **Full Stack / Backend Engineer** who enjoys turning ideas into reliable, production-ready software.
 
@@ -182,6 +182,10 @@ Mobile-first wellness platform combining consultations, habit tracking, content,
 
 <h2 align="center">🛠️ TECHNOLOGY UNIVERSE</h2>
 
+<div align="center">
+<img src="assets/tech-marquee.svg" width="860" alt="Scrolling technologies: Node.js, React, Next.js, TypeScript and more"/>
+</div>
+
 ### ⚡ Backend
 
 <div align="center">
@@ -290,6 +294,10 @@ Mobile-first wellness platform combining consultations, habit tracking, content,
 
 <br/><br/>
 
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=chauhan2023&theme=react-dark&hide_border=true&area=true" width="100%" alt="Animated contribution activity graph"/>
+
+<br/><br/>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Chauhan2023/Chauhan2023/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Chauhan2023/Chauhan2023/output/github-contribution-grid-snake.svg" />
@@ -331,6 +339,8 @@ Mobile-first wellness platform combining consultations, habit tracking, content,
 <br/>
 
 <div align="center">
+
+<img src="assets/rocket.svg" width="72" alt="Animated rocket"/>
 
 ### ✨ Building. Shipping. Improving.
 

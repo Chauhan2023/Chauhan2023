@@ -49,6 +49,11 @@
   <rect x="336" y="286" width="9" height="16" fill="#A78BFA">
     <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
   </rect>
+  <!-- moving scan line -->
+  <rect x="24" y="70" width="432" height="2" fill="#22D3EE" opacity="0.55">
+    <animate attributeName="y" values="70;205;70" dur="7s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.55;0.15;0.55" dur="7s" repeatCount="indefinite"/>
+  </rect>
   <circle cx="432" cy="88" r="26" fill="none" stroke="#312E81" stroke-width="3">
     <animate attributeName="r" values="20;30;20" dur="3s" repeatCount="indefinite"/>
     <animate attributeName="opacity" values="0.9;0.2;0.9" dur="3s" repeatCount="indefinite"/>

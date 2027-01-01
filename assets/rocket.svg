@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="120" viewBox="0 0 96 120" role="img" aria-label="Animated rocket">
+  <!-- twinkling stars -->
+  <g fill="#22D3EE">
+    <circle cx="14" cy="18" r="2.5"><animate attributeName="opacity" values="1;0.15;1" dur="1.4s" repeatCount="indefinite"/></circle>
+    <circle cx="82" cy="12" r="2"><animate attributeName="opacity" values="0.2;1;0.2" dur="1.8s" begin="0.4s" repeatCount="indefinite"/></circle>
+    <circle cx="74" cy="38" r="1.8"><animate attributeName="opacity" values="1;0.2;1" dur="1.1s" begin="0.7s" repeatCount="indefinite"/></circle>
+    <circle cx="10" cy="52" r="1.6"><animate attributeName="opacity" values="0.3;1;0.3" dur="1.6s" begin="0.2s" repeatCount="indefinite"/></circle>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 6; 0 -8; 0 6" dur="2.4s" repeatCount="indefinite"/>
+    <!-- flame -->
+    <path d="M48 88 C40 98 44 108 48 116 C52 108 56 98 48 88Z" fill="#F59E0B">
+      <animate attributeName="opacity" values="1;0.55;1" dur="0.5s" repeatCount="indefinite"/>
+    </path>
+    <path d="M48 88 C43 95 45 102 48 106 C51 102 53 95 48 88Z" fill="#FACC15">
+      <animate attributeName="opacity" values="0.7;1;0.7" dur="0.4s" repeatCount="indefinite"/>
+    </path>
+    <!-- body -->
+    <path d="M48 10 C62 26 66 48 63 74 L33 74 C30 48 34 26 48 10Z" fill="#E5E7EB"/>
+    <path d="M48 10 C56 20 61 32 62 46 L34 46 C35 32 40 20 48 10Z" fill="#7C3AED"/>
+    <circle cx="48" cy="60" r="9" fill="#22D3EE" stroke="#312E81" stroke-width="3"/>
+    <!-- fins -->
+    <path d="M33 62 C24 72 22 82 24 88 L34 84Z" fill="#0F766E"/>
+    <path d="M63 62 C72 72 74 82 72 88 L62 84Z" fill="#0F766E"/>
+  </g>
+</svg>
