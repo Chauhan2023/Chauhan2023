@@ -355,7 +355,11 @@ Architecture → Implementation → Review → Testing → Production
 
 ### ✨ Building. Shipping. Improving.
 
-**Currently building scalable backend systems & production-ready products.**
+**Currently building scalable backend systems & production-ready products in 2026.**
+
+<br/>
+
+<sub>© 2026 Rohit Chauhan</sub>
 
 <br/>
 
