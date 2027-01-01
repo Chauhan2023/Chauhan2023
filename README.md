@@ -311,13 +311,13 @@ Architecture → Implementation → Review → Testing → Production
 
 <div align="center">
 
-<img src="https://github-readme-stats.shion.dev/api?username=chauhan2023&theme=transparent&hide_border=true&include_all_commits=false&count_private=false&title_color=A78BFA&text_color=D4D4D8&icon_color=22D3EE" height="170"/>
+<img src="https://github-readme-stats.shion.dev/api?username=chauhan2023&theme=transparent&hide_border=true&include_all_commits=true&count_private=false&cache_seconds=3600&title_color=A78BFA&text_color=D4D4D8&icon_color=22D3EE" height="170"/>
 
 <img src="https://streak-stats.demolab.com/?user=chauhan2023&theme=transparent&hide_border=true&ring=A78BFA&fire=22D3EE&currStreakLabel=A78BFA&sideLabels=D4D4D8&dates=71717A" height="170"/>
 
 <br/>
 
-<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=chauhan2023&theme=transparent&hide_border=true&include_all_commits=false&count_private=false&layout=compact&title_color=A78BFA&text_color=D4D4D8" height="170"/>
+<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=chauhan2023&theme=transparent&hide_border=true&include_all_commits=false&count_private=false&cache_seconds=3600&layout=compact&title_color=A78BFA&text_color=D4D4D8" height="170"/>
 
 <br/><br/>
 
