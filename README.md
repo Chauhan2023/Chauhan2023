@@ -30,8 +30,6 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=header&color=0:7C3AED,50:312E81,100:0F766E" width="100%"/>
-
 ---
 
 <h2 align="center">⚡ ABOUT ME</h2>
