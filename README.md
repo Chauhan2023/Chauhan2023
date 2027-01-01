@@ -130,6 +130,12 @@ Mobile-first wellness platform with doctor consultations, mood tracking, habit t
 
 <div align="center">
 
+<a href="https://github.com/Chauhan2023?tab=contributions">
+<img src="https://img.shields.io/badge/2026_Contributions_incl_private-1,170%2B-4F46E5?style=for-the-badge" alt="1,170+ contributions in 2026 including private contributions"/>
+</a>
+
+<br/><br/>
+
 <img src="https://github-readme-stats.shion.dev/api?username=Chauhan2023&theme=transparent&hide_border=true&include_all_commits=true&count_private=false&cache_seconds=3600&title_color=818CF8&text_color=D4D4D8&icon_color=38BDF8" height="170"/>
 
 <img src="https://streak-stats.demolab.com/?user=chauhan2023&theme=transparent&hide_border=true&ring=6366F1&fire=38BDF8&currStreakLabel=818CF8&sideLabels=D4D4D8&dates=71717A" height="170"/>
