@@ -183,7 +183,7 @@ Mobile-first wellness platform combining consultations, habit tracking, content,
 <h2 align="center">🛠️ TECHNOLOGY UNIVERSE</h2>
 
 <div align="center">
-<img src="assets/tech-marquee.svg" width="860" alt="Scrolling technologies: Node.js, React, Next.js, TypeScript and more"/>
+<img src="assets/tech-marquee.svg?v=3" width="860" alt="Scrolling technologies: Node.js, React, Next.js, TypeScript and more"/>
 </div>
 
 ### ⚡ Backend

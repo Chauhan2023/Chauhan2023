@@ -8,13 +8,23 @@
       <stop offset="1" stop-color="#34D399"/>
     </linearGradient>
     <clipPath id="clip"><rect x="0" y="0" width="900" height="72"/></clipPath>
+    <!-- one copy: every word sits in its own fixed 128px slot (period = 900px) -->
+    <g id="words" font-family="monospace" font-size="17" font-weight="bold" fill="url(#g)">
+      <text x="10" y="45">NODE.JS ✦</text>
+      <text x="138" y="45">REACT ✦</text>
+      <text x="266" y="45">NEXT.JS ✦</text>
+      <text x="394" y="45">TYPESCRIPT ✦</text>
+      <text x="522" y="45">REDIS ✦</text>
+      <text x="650" y="45">WEBSOCKETS ✦</text>
+      <text x="778" y="45">AWS ✦</text>
+    </g>
   </defs>
   <rect width="900" height="72" rx="14" fill="#0B0B12"/>
-  <g clip-path="url(#clip)" font-family="monospace" font-size="18" font-weight="bold" fill="url(#g)">
+  <g clip-path="url(#clip)">
     <g>
-      <animateTransform attributeName="transform" type="translate" from="0 0" to="-890 0" dur="20s" repeatCount="indefinite"/>
-      <text x="10" y="45" textLength="880" lengthAdjust="spacing">NODE.JS ✦ REACT ✦ NEXT.JS ✦ TYPESCRIPT ✦ REDIS ✦ WEBSOCKETS ✦ AWS ✦</text>
-      <text x="900" y="45" textLength="880" lengthAdjust="spacing">NODE.JS ✦ REACT ✦ NEXT.JS ✦ TYPESCRIPT ✦ REDIS ✦ WEBSOCKETS ✦ AWS ✦</text>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-900 0" dur="22s" repeatCount="indefinite"/>
+      <use href="#words" x="0"/>
+      <use href="#words" x="900"/>
     </g>
   </g>
 </svg>
