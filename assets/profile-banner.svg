@@ -6,34 +6,51 @@
       <stop offset="1" stop-color="#172554"/>
     </linearGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <animate attributeName="x1" values="0;0.35;0" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1;0.65;1" dur="8s" repeatCount="indefinite"/>
       <stop offset="0" stop-color="#38BDF8"/>
       <stop offset="1" stop-color="#818CF8"/>
     </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.08"/>
+      <stop offset="0.5" stop-color="#818CF8" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#0F766E" stop-opacity="0.08"/>
+    </linearGradient>
   </defs>
-  <rect width="1000" height="250" rx="20" fill="url(#bg)"/>
-  <rect x="1" y="1" width="998" height="248" rx="19" fill="none" stroke="#334155" stroke-opacity="0.8"/>
-  <rect x="48" y="40" width="5" height="130" rx="2.5" fill="url(#accent)"/>
-  <text x="76" y="78" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="700" fill="#F8FAFC">Rohit Chauhan</text>
-  <text x="78" y="114" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#38BDF8">Backend Engineer · Full Stack Developer</text>
-  <text x="78" y="149" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#CBD5E1">Scalable APIs · Real-time systems · Production infrastructure</text>
-  <text x="78" y="185" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#94A3B8">Node.js  /  React  /  Next.js  /  React Native</text>
-  <!-- quiet architecture motif -->
-  <g stroke="#38BDF8" stroke-width="2" fill="none" opacity="0.7">
-    <path d="M730 98 H790 M850 98 H910 M790 158 V178 H850 V158"/>
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;1" dur="1.2s" fill="freeze"/>
+    <rect width="1000" height="250" rx="20" fill="url(#bg)"/>
+    <rect x="1" y="1" width="998" height="248" rx="19" fill="none" stroke="#334155" stroke-opacity="0.8"/>
+    <rect x="48" y="40" width="5" height="130" rx="2.5" fill="url(#accent)"/>
+    <text x="76" y="78" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="700" fill="#F8FAFC">Rohit Chauhan</text>
+    <text x="78" y="114" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#38BDF8">Backend Engineer · Full Stack Developer</text>
+    <text x="78" y="149" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#CBD5E1">Scalable APIs · Real-time systems · Production infrastructure</text>
+    <text x="78" y="185" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#94A3B8">Node.js  /  React  /  Next.js  /  React Native</text>
+    <text x="78" y="216" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#64748B">Designing systems that stay reliable in production.</text>
+    <g stroke="url(#fade)" stroke-width="2" fill="none">
+      <path d="M700 98 H800 M860 98 H960 M800 158 V178 H860 V158">
+        <animate attributeName="stroke-opacity" values="0.55;0.95;0.55" dur="6s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <g font-family="monospace" font-size="12" text-anchor="middle">
+      <rect x="700" y="70" width="100" height="50" rx="8" fill="#172033" stroke="#475569"/>
+      <text x="750" y="100" fill="#E2E8F0">CLIENT</text>
+      <rect x="800" y="70" width="100" height="50" rx="8" fill="#172033" stroke="#38BDF8"/>
+      <text x="850" y="100" fill="#E2E8F0">API</text>
+      <rect x="860" y="130" width="100" height="50" rx="8" fill="#172033" stroke="#818CF8"/>
+      <text x="910" y="160" fill="#E2E8F0">DATA</text>
+      <rect x="740" y="130" width="100" height="50" rx="8" fill="#172033" stroke="#475569"/>
+      <text x="790" y="160" fill="#E2E8F0">EVENTS</text>
+    </g>
+    <!-- request to production journey, one gentle pulse -->
+    <circle cy="98" r="4" fill="#38BDF8">
+      <animate attributeName="cx" values="730;790;850" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;1;0.2" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cy="158" r="3.5" fill="#818CF8">
+      <animate attributeName="cx" values="850;910;910" dur="4s" begin="3.2s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="98;118;158" dur="4s" begin="3.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0.1" dur="4s" begin="3.2s" repeatCount="indefinite"/>
+    </circle>
   </g>
-  <g font-family="monospace" font-size="12" text-anchor="middle">
-    <rect x="700" y="70" width="100" height="50" rx="8" fill="#172033" stroke="#475569"/>
-    <text x="750" y="100" fill="#E2E8F0">CLIENT</text>
-    <rect x="800" y="70" width="100" height="50" rx="8" fill="#172033" stroke="#38BDF8"/>
-    <text x="850" y="100" fill="#E2E8F0">API</text>
-    <rect x="860" y="130" width="100" height="50" rx="8" fill="#172033" stroke="#818CF8"/>
-    <text x="910" y="160" fill="#E2E8F0">DATA</text>
-    <rect x="740" y="130" width="100" height="50" rx="8" fill="#172033" stroke="#475569"/>
-    <text x="790" y="160" fill="#E2E8F0">EVENTS</text>
-  </g>
-  <circle cx="790" cy="98" r="4" fill="#38BDF8">
-    <animate attributeName="cx" values="730;790;850;910" dur="4s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="1;1;0" keyTimes="0;0.8;1" dur="4s" repeatCount="indefinite"/>
-  </circle>
-  <text x="78" y="216" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#64748B">Designing systems that stay reliable in production.</text>
 </svg>

@@ -1,5 +1,9 @@
 <div align="center">
-  <img src="assets/profile-banner.svg?v=1" width="100%" alt="Rohit Chauhan — Backend Engineer and Full Stack Developer"/>
+  <img src="assets/profile-banner.svg?v=2" width="100%" alt="Rohit Chauhan - Backend Engineer and Full Stack Developer"/>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&animation=fadeIn&color=0:0F172A,45:1E3A8A,80:3730A3,100:0F766E" width="100%" alt="Animated profile header wave"/>
 </div>
 
 <br/>
@@ -32,6 +36,8 @@ I work across the complete delivery path: **requirements → system design → i
 ---
 
 ## Selected production work
+
+<img src="assets/divider.svg?v=1" width="100%" alt="Animated section divider"/>
 
 ### SchoolSharthi — School Management ERP
 **Live:** [schoolsharthi.com](https://schoolsharthi.com) · [Admin portal](https://app.schoolsharthi.com)
@@ -108,21 +114,9 @@ Mobile-first wellness platform combining doctor consultations, mood and habit tr
 
 ## How I ship
 
-```text
-Requirements
-     ↓
-System design + database architecture
-     ↓
-Backend APIs + business logic
-     ↓
-Web / mobile implementation
-     ↓
-Testing + code review
-     ↓
-CI/CD + production deployment
-     ↓
-Monitoring + production support
-```
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2400&pause=700&color=38BDF8&center=true&vCenter=true&width=760&lines=Requirements;System+design+%2B+database+architecture;Backend+APIs+%2B+business+logic;Web+%2F+mobile+implementation;Testing+%2B+code+review;CI%2FCD+%2B+production+deployment;Monitoring+%2B+production+support" alt="Delivery workflow animation"/>
+</div>
 
 **Engineering principle:** fast delivery matters, but reliability, maintainability and clear ownership matter more.
 
